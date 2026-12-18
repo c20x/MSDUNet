@@ -1,4 +1,6 @@
-# MSDUNet | Patient-level train, validation and test
+# MSDUNet
+
+Patient-level training, validation and testing for 2D MRI lesion segmentation.
 
 This standalone implementation trains the 2D MSDUNet segmentation model and its learned/constant prior variants. It implements a **new validation-selected protocol**. It does not reproduce historical best-test-selected scores. No training images, patient lists, weights, or historical results are bundled. This package covers MSDUNet, not third-party baselines such as nnU-Net.
 
